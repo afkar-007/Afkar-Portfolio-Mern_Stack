@@ -5,7 +5,7 @@ export const photo = (id) => `https://images.unsplash.com/${id}?w=1200&q=80&auto
 export const DEFAULT_ITEMS = [
  
   {
-    src: 'ProjectImages/pepper.png',
+    src: 'projectImages/pepper.png',
     alt: 'Pepper',
     title: 'Pepper',
     subtitle: 'E-Commerce Web Application',
@@ -14,7 +14,7 @@ export const DEFAULT_ITEMS = [
     link: 'https://pepper-web-navy.vercel.app/'
   },
   {
-    src: 'ProjectImages/RedVault.png',
+    src: 'projectImages/RedVault.png',
     alt: 'Red Vault',
     title: 'Red Vault',
     subtitle: 'Expense Tracker & Notes App',
@@ -23,7 +23,7 @@ export const DEFAULT_ITEMS = [
     link: 'https://red-vault-delta.vercel.app/'
   },
   {
-    src: 'ProjectImages/Route66.png',
+    src: 'projectImages/Route66.png',
     alt: 'Route 66',
     title: 'Route 66',
     subtitle: 'Real-Time Chat App',
@@ -32,7 +32,7 @@ export const DEFAULT_ITEMS = [
     link: 'https://route-66-indol.vercel.app/'
   },
   {
-    src: 'ProjectImages/TaskFlow.png',
+    src: 'projectImages/TaskFlow.png',
     alt: 'Task Flow',
     title: 'Task Flow',
     subtitle: 'Workflow Management App',
@@ -41,7 +41,7 @@ export const DEFAULT_ITEMS = [
     link: 'https://task-flow-web-tau.vercel.app/'
   },
   {
-    src: 'ProjectImages/Nutriora.png',
+    src: 'projectImages/Nutriora.png',
     alt: 'Nutriora',
     title: 'Nutriora',
     subtitle: 'Health & Nutrition Website (Freelance)',
@@ -50,7 +50,7 @@ export const DEFAULT_ITEMS = [
     link: 'https://nutriora-eight.vercel.app/'
   },
   {
-    src: 'ProjectImages/RoloStay.png',
+    src: 'projectImages/RoloStay.png',
     alt: 'RoloStay',
     title: 'RoloStay',
     subtitle: 'PG Management App',
