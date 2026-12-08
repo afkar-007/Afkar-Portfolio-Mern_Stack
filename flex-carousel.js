@@ -3,54 +3,62 @@ import { Renderer, Program, Mesh, Triangle, Plane, Texture, RenderTarget } from 
 export const photo = (id) => `https://images.unsplash.com/${id}?w=1200&q=80&auto=format&fit=max`;
 
 export const DEFAULT_ITEMS = [
+ 
   {
-    src: 'Project Images/Cafe Website.png',
-    alt: 'Cafe Website',
-    title: 'Cafe Website',
-    subtitle: 'Editorial Coffee House Experience',
-    description: 'A full-stack cafe management system with an admin portal for orders, menu, and reservations',
-    link: 'https://mochaandmiso.web.app/'
+    src: 'ProjectImages/pepper.png',
+    alt: 'Pepper',
+    title: 'Pepper',
+    subtitle: 'E-Commerce Web Application',
+    description: 'A responsive e-commerce web application built with React.js and JavaScript, covering frontend development, application logic, and data handling.',
+    tools: ['MERN Stack', 'React.js', 'JavaScript', 'Vercel'],
+    link: 'https://pepper-web-navy.vercel.app/'
   },
   {
-    src: 'Project Images/Design Studio.png',
-    alt: 'Design Studio',
-    title: 'Design Studio',
-    subtitle: 'Creative Agency & Brand Identity',
-    description: 'A bold design studio website built to showcase creative services, brand identity, and digital experiences',
-    link: 'https://echo-design-studio-ex.vercel.app/'
+    src: 'ProjectImages/RedVault.png',
+    alt: 'Red Vault',
+    title: 'Red Vault',
+    subtitle: 'Expense Tracker & Notes App',
+    description: 'An expense tracker and notes web app for daily budgeting and note-taking, with transaction logging, categorized expenses, and persistent note storage.',
+    tools: ['React.js', 'JavaScript', 'Node.js', 'Express.js', 'MongoDB'],
+    link: 'https://red-vault-delta.vercel.app/'
   },
   {
-    src: 'Project Images/Photographer Portfolio.png',
-    alt: 'Photographer Portfolio',
-    title: 'Photographer Portfolio',
-    subtitle: 'Editorial & Analog Photography',
-    description: 'An analog & editorial photography portfolio showcasing timeless visual stories',
-    link: 'https://julianvance.vercel.app/'
+    src: 'ProjectImages/Route66.png',
+    alt: 'Route 66',
+    title: 'Route 66',
+    subtitle: 'Real-Time Chat App',
+    description: 'An instant messaging platform with Socket.io for real-time, event-driven chat and JWT authentication.',
+    tools: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Socket.io', 'JWT'],
+    link: 'https://route-66-indol.vercel.app/'
   },
   {
-    src: 'Project Images/Portfolio Design.png',
-    alt: 'Portfolio Design',
-    title: 'Portfolio Design',
-    subtitle: 'Minimalist Creative Developer Portfolio',
-    description: 'A sleek, high-performance portfolio crafted with modern typography, fluid interactions, and curated creative work.',
-    link: 'https://echooo.web.app/'
+    src: 'ProjectImages/TaskFlow.png',
+    alt: 'Task Flow',
+    title: 'Task Flow',
+    subtitle: 'Workflow Management App',
+    description: 'A task management application with RESTful APIs to track task lifecycles, priorities, and workflow updates.',
+    tools: ['MERN Stack', 'React.js', 'Node.js', 'Express.js', 'MongoDB'],
+    link: 'https://task-flow-web-tau.vercel.app/'
   },
   {
-    src: 'Project Images/Portfolio Website.png',
-    alt: 'Portfolio Website',
-    title: 'Portfolio Website',
-    subtitle: 'Personal Developer & Designer Portfolio',
-    description: 'A personal portfolio highlighting full-stack engineering, interactive UI components, and modern web craft.',
-    link: 'https://jishnumondal.vercel.app/'
+    src: 'ProjectImages/Nutriora.png',
+    alt: 'Nutriora',
+    title: 'Nutriora',
+    subtitle: 'Health & Nutrition Website (Freelance)',
+    description: 'A complete health and nutrition website built from scratch to live production, with a fully responsive layout, interactive UI components, and optimized media for fast loading.',
+    tools: ['React.js', 'Responsive Design', 'Vercel'],
+    link: 'https://nutriora-eight.vercel.app/'
   },
   {
-    src: 'Project Images/Sen Cruzo-Client Portfolio.png',
-    alt: 'Sen Cruzo',
-    title: 'Sen Cruzo',
-    subtitle: 'Luxury Architectural & Client Portfolio',
-    description: 'A bespoke editorial portfolio designed for high-profile client presentation, featuring immersive layouts and architectural visual storytelling.',
-    link: 'https://sencruzo.web.app/'
+    src: 'ProjectImages/RoloStay.png',
+    alt: 'RoloStay',
+    title: 'RoloStay',
+    subtitle: 'PG Management App',
+    description: 'A paying guest management application for room and tenant tracking, with interactive management interfaces and status trackers.',
+    tools: ['React.js', 'Node.js', 'MongoDB', 'Vercel'],
+    link: 'https://rolo-stay.vercel.app/'
   }
+
 ];
 
 export const BEND_PRESETS = {
